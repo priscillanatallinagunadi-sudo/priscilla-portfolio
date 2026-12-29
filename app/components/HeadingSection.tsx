@@ -809,8 +809,7 @@ export default function HeroSection() {
             className="text-sm text-neutral-600"
             style={{ fontFamily: "var(--font-antic), sans-serif" }}
           >
-            Copyright © {new Date().getFullYear()} - All rights reserved by{" "}
-            <span className="font-semibold" style={{ color: accentColor }}>
+            Copyright © 2026 - All rights reserved by{" "}            <span className="font-semibold" style={{ color: accentColor }}>
               Priscilla Natallina Gunadi
             </span>
           </p>
