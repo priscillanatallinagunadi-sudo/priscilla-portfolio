@@ -798,6 +798,24 @@ export default function HeroSection() {
           </div>
         </section>
       </div>
+
+      {/* Footer */}
+      <footer
+        className="w-full py-6 px-4 text-center border-t border-neutral-200 mt-12"
+        style={{ backgroundColor: "hsl(0 0% 96%)" }}
+      >
+        <aside>
+          <p
+            className="text-sm text-neutral-600"
+            style={{ fontFamily: "var(--font-antic), sans-serif" }}
+          >
+            Copyright © {new Date().getFullYear()} - All rights reserved by{" "}
+            <span className="font-semibold" style={{ color: accentColor }}>
+              Priscilla Natallina Gunadi
+            </span>
+          </p>
+        </aside>
+      </footer>
     </div>
   );
 }
